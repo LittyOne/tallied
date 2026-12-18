@@ -1,0 +1,22 @@
+{
+  "name": "tallied",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.ts",
+  "engines": {
+    "node": ">=24.3.0 <25"
+  },
+  "scripts": {
+    "start": "expo start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "expo": "~58.1.0",
+    "react": "19.3.0",
+    "react-native": "~0.88.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "typescript": "~6.0.0"
+  }
+}

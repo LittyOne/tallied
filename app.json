@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "Tallied",
+    "slug": "tallied",
+    "version": "0.1.0",
+    "platforms": ["android", "ios"]
+  }
+}
